@@ -1,0 +1,49 @@
+/* Design tokens. Change a value here to restyle the whole site. */
+:root {
+  /* Four primary colours */
+  --teal: #0F3D3E;
+  --sand: #F7F1E8;
+  --marigold: #F2A93B;
+  --ink: #1E2A2A;
+
+  /* Supporting tones */
+  --white: #FFFFFF;
+  --teal-soft: #E4EDE9;
+  --marigold-dark: #DB8F1C;
+  --muted: #55625F;
+  --line: rgba(30, 42, 42, 0.12);
+  --error: #B3261E;
+
+  /* Typography */
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --h1: clamp(2.5rem, 5vw + 1rem, 4.5rem);
+  --h2: clamp(1.9rem, 2.5vw + 1rem, 3rem);
+  --h3: 1.25rem;
+
+  /* Spacing scale (rem) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4rem;
+  --space-8: 6rem;
+  --section-space: clamp(4rem, 8vw, 7rem);
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+
+  /* Shape and motion */
+  --radius-sm: 12px;
+  --radius: 20px;
+  --radius-lg: 36px;
+  --shadow: 0 12px 32px rgba(15, 61, 62, 0.08);
+  --shadow-hover: 0 18px 40px rgba(15, 61, 62, 0.14);
+  --transition: 0.25s ease;
+}
