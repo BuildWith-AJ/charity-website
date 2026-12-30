@@ -14,15 +14,11 @@ function setNavOpen(isOpen) {
   navToggle.setAttribute("aria-expanded", isOpen);
 }
 
-navToggle.addEventListener("click", () => {
-  setNavOpen(!siteNav.classList.contains("is-open"));
-});
-siteNav.addEventListener("click", (event) => {
-  if (event.target.closest("a")) setNavOpen(false);
-});
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") setNavOpen(false);
-});
+if (navToggle && siteNav) {
+  navToggle.addEventListener("click", () => setNavOpen(!siteNav.classList.contains("is-open")));
+  siteNav.addEventListener("click", (event) => { if (event.target.closest("a")) setNavOpen(false); });
+  document.addEventListener("keydown", (event) => { if (event.key === "Escape") setNavOpen(false); });
+}
 
 // 3. Scroll reveal: fade sections in once as they enter the screen.
 const revealObserver = new IntersectionObserver(
